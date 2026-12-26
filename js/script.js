@@ -12,7 +12,8 @@ const esc = value => String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;
 const total = (year,column=0) => journalNames.reduce((sum,key)=>sum+data.totals[key][year][column],0);
 const heading = (title,subtitle) => `<div class="heading"><h1>${title}</h1><p>${subtitle}</p></div>`;
 const choices = (label,keys,value,fullName) => `<div class="choices" role="group" aria-label="${label}">${keys.map(key=>`<button type="button" data-choice="${key}" aria-label="${esc(fullName(key))}" aria-pressed="${key===value}">${key}</button>`).join('')}</div>`;
-const svg = (label,body,w,h) => `<div class="figure"><svg viewBox="0 0 ${w} ${h}" role="img" aria-label="${esc(label)}">${body}</svg></div>`;
+const svg = (label, body, w, h, className = '') =>
+  `<div class="figure"><svg class="${className}" viewBox="0 0 ${w} ${h}" preserveAspectRatio="${className === 'year-bars' ? 'none' : 'xMidYMid meet'}" role="img" aria-label="${esc(label)}">${body}</svg></div>`;
 const text = (x,y,label,anchor='start',style='')=>`<text x="${x}" y="${y}" text-anchor="${anchor}" class="${style}">${esc(label)}</text>`;
 const rect = (x,y,w,h,fill)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="2" fill="${fill}"/>`;
 const line = (x,y,x2,y2)=>`<line class="gridline" x1="${x}" y1="${y}" x2="${x2}" y2="${y2}"/>`;
@@ -43,7 +44,7 @@ function yearBars(year){
     const y=12+i*25;
     body+=text(2,y+12,key)+rect(x(0),y,Math.max(0,x(value)-x(0)),13,colors[key])+text(x(value)+7,y+11,value,'start','value');
   });
-  return svg(year+' paper counts by journal',body,565,192);
+  return svg(year+' paper counts by journal',body,565,192,'year-bars');
 }
 function yearPanels(direction=0){
   const year=state.year;
