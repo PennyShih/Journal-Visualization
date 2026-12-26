@@ -6,7 +6,6 @@
     font-style: normal;
     font-display: swap;
 }
-
 :root {
     --main-coler: rgba(43, 111, 133, 1);
     --buttonblue: rgba(217, 237, 244, 1);
@@ -22,29 +21,24 @@
     --rank2: #4a8396;
     --rank3: #a8cbd5;
 }
-
 * {
     box-sizing: border-box;
 }
-
 body {
     margin: 0;
     background: var(--bg);
     color: var(--navy);
     font: 15px/1.5 system-ui, sans-serif;
 }
-
 header {
     background: var(--main-coler);
     color: white;
 }
-
 header > div,
 main {
     width: min(1220px, calc(100% - 40px));
     margin: auto;
 }
-
 header > div {
     display: flex;
     justify-content: space-between;
@@ -52,11 +46,9 @@ header > div {
     gap: 14px;
     padding: 14px 0;
 }
-
 .brand {
     font: 700 22px Georgia, serif;
 }
-
 nav,
 .choices,
 .arrows,
@@ -65,7 +57,6 @@ nav,
     gap: 8px;
     flex-wrap: wrap;
 }
-
 button {
     font: inherit;
     font-weight: 650;
@@ -76,78 +67,62 @@ button {
     cursor: pointer;
     padding: 8px 16px;
 }
-
 button:hover {
     background: var(--buttonblue);
 }
-
 button:focus-visible {
     outline: 3px solid #237ec6;
     outline-offset: 2px;
 }
-
 button[aria-pressed=true] {
     background: var(--rank1);
     color: white;
     border-color: var(--rank1);
 }
-
 nav button[aria-pressed=true] {
     background: var(--buttonblue);
     color: var(--navy);
 }
-
 button:disabled {
     opacity: .36;
     cursor: default;
 }
-
 main {
     padding: 28px 0 42px;
 }
-
 h1,
 h2,
 h3,
 p {
     margin: 0;
 }
-
 h1 {
     font: 700 clamp(32px, 5vw, 48px)/1.12 Georgia, serif;
 }
-
 h2 {
     font-size: 21px;
 }
-
 h3 {
     font-size: 16px;
 }
-
 .heading {
     margin-bottom: 20px;
 }
-
 .heading p,
 .muted,
 .notes {
     color: var(--muted);
 }
-
 .heading p {
     margin-top: 6px;
 }
-
 .choices {
     margin-bottom: 16px;
 }
-
 .choices button {
     flex: 1;
     min-width: 88px;
 }
-
 .card,
 .stat,
 .summary,
@@ -156,19 +131,16 @@ h3 {
     border: 1px solid var(--line);
     border-radius: 14px;
 }
-
 .card {
     padding: 20px;
     margin-bottom: 16px;
 }
-
 .stats {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 12px;
     margin-bottom: 16px;
 }
-
 .stat {
     padding: 14px 18px;
     display: flex;
@@ -176,14 +148,12 @@ h3 {
     align-items: center;
     gap: 8px;
 }
-
 .stat strong,
 .metric {
     font: 700 32px/1.2 Georgia, serif;
     color: var(--title);
     white-space: nowrap;
 }
-
 .explorer {
     background: #a7c6db;
     border-radius: 14px;
@@ -193,49 +163,40 @@ h3 {
     gap: 12px;
     touch-action: pan-y;
 }
-
 .summary,
 .chart-pane {
     min-width: 0;
     overflow: hidden;
     padding: 16px;
 }
-
 .summary {
     background: #e9f2f6;
 }
-
 .summary h2 {
     font: 700 32px/1.15 Georgia, serif;
     color: var(--title);
     margin-bottom: 12px;
 }
-
 dl {
     margin: 0;
 }
-
 dt {
     color: var(--muted);
     margin-top: 7px;
 }
-
 dd {
     margin: 0;
     font-weight: 650;
 }
-
 .chart-header {
     display: flex;
     align-items: center;
     justify-content: space-between;
     gap: 8px;
 }
-
 .arrows {
     flex-wrap: nowrap;
 }
-
 .arrows button {
     padding: 0;
     width: 42px;
@@ -243,7 +204,6 @@ dd {
     display: grid;
     place-items: center;
 }
-
 .arrow-icon {
     display: block;
     width: 27px;
@@ -251,19 +211,15 @@ dd {
     background: currentColor;
     clip-path: polygon(0 35%, 58% 35%, 58% 0, 100% 50%, 58% 100%, 58% 65%, 0 65%);
 }
-
 .arrow-left {
     transform: scaleX(-1);
 }
-
 .arrow-right {
     transform: none;
 }
-
 .slide {
     animation: arrive .3s ease both;
 }
-
 @keyframes arrive {
     from {
         transform: translateX(var(--slide-from));
@@ -275,40 +231,32 @@ dd {
         opacity: 1;
     }
 }
-
 @media (prefers-reduced-motion: reduce) {
     .slide {
         animation: none;
     }
 }
-
 .overview {
     display: grid;
     grid-template-columns: minmax(220px, .65fr) minmax(0, 1.35fr);
     gap: 18px;
 }
-
 .overview > div {
     min-width: 0;
 }
-
 .overview .metric {
     margin-top: 6px;
 }
-
 .overview h2 {
     margin-bottom: 6px;
 }
-
 .overview .label {
     margin-top: 18px;
 }
-
 .figure {
     margin: 8px 0 0;
     overflow: auto;
 }
-
 .figure svg {
     display: block;
     width: 100%;
@@ -317,31 +265,25 @@ dd {
     font: 12px system-ui, sans-serif;
     color: var(--muted);
 }
-
 .figure .value {
     fill: var(--navy);
     font-weight: 650;
 }
-
 .gridline {
     stroke: var(--line);
 }
-
 svg text {
     fill: currentColor;
 }
-
 .table-scroll {
     overflow: auto;
     margin-top: 10px;
 }
-
 table {
     border-collapse: collapse;
     width: 100%;
     min-width: 570px;
 }
-
 th,
 td {
     padding: 7px 10px;
@@ -349,37 +291,30 @@ td {
     vertical-align: top;
     border-bottom: 1px solid var(--line);
 }
-
 thead {
     background: #e3eff4;
     color: var(--title);
 }
-
 tbody tr:nth-child(even) {
     background: #f5f9fb;
 }
-
 .number {
     text-align: right;
     font-variant-numeric: tabular-nums;
     white-space: nowrap;
 }
-
 .placement {
     display: flex;
     justify-content: space-between;
     gap: 12px;
 }
-
 .placement b {
     font-variant-numeric: tabular-nums;
     color: var(--rank1);
 }
-
 .rank-cell {
     min-width: 130px;
 }
-
 .stack {
     display: flex;
     min-width: 110px;
@@ -390,44 +325,36 @@ tbody tr:nth-child(even) {
     height: 15px;
     margin-top: 3px;
 }
-
 .stack span:nth-child(1),
 .r1 {
     background: var(--rank1);
 }
-
 .stack span:nth-child(2),
 .r2 {
     background: var(--rank2);
 }
-
 .stack span:nth-child(3),
 .r3 {
     background: var(--rank3);
 }
-
 .legend {
     margin-top: 8px;
     color: var(--muted);
 }
-
 .legend span {
     display: inline-flex;
     align-items: center;
     gap: 5px;
 }
-
 .swatch {
     width: 11px;
     height: 11px;
     border-radius: 2px;
 }
-
 .notes {
     font-size: 13px;
     margin-top: 12px;
 }
-
 .sr-only {
     position: absolute;
     width: 1px;
@@ -436,37 +363,29 @@ tbody tr:nth-child(even) {
     clip-path: inset(50%);
     white-space: nowrap;
 }
-
 /* 後續樣式覆蓋 */
-
 body {
     font-family: Inter, Arial, sans-serif;
     background: #f1f7fa;
     color: #162e3a;
 }
-
 header {
     background: #286579;
 }
-
 header > div,
 main {
     width: min(1328px, calc(100% - 8%));
 }
-
 header > div {
     min-height: 86px;
     padding: 12px 0;
 }
-
 .brand {
     font: 400 clamp(23px, 2.65vw, 38px) "IM FELL Double Pica", Georgia, serif;
 }
-
 nav {
     gap: 18px;
 }
-
 nav button {
     width: 146px;
     min-height: 44px;
@@ -474,11 +393,9 @@ nav button {
     font-size: 23px;
     background: var(--buttonwhite);
 }
-
 main {
     padding-top: 30px;
 }
-
 .heading {
     display: flex;
     align-items: baseline;
@@ -486,19 +403,16 @@ main {
     column-gap: 8px;
     margin-bottom: 21px;
 }
-
 h1 {
     font-family: "ProjectSerif", Georgia, serif;
     font-weight: 800;
     font-size: clamp(32px, 4vw, 52px);
     line-height: 1.12;
 }
-
 .choices {
     gap: 5px;
     margin-bottom: 20px;
 }
-
 .choices button {
     border: 0;
     border-radius: 9px;
@@ -506,23 +420,19 @@ h1 {
     padding: 6px;
     font-size: 16px;
 }
-
 .card,
 .stat,
 .summary,
 .chart-pane {
     border: 0;
 }
-
 .card {
     border-radius: 16px;
 }
-
 .stats {
     gap: 16px;
     margin-bottom: 18px;
 }
-
 .stat {
     min-height: 108px;
     display: grid;
@@ -530,41 +440,33 @@ h1 {
     padding: 15px 26px;
     color: #4f635d;
 }
-
 .stat > span {
     font-size: 22px;
 }
-
 .stat strong {
     border-left: 1px solid #7c9ca9;
     padding: 7px 0 7px 22px;
     font-family: Inter, Arial, sans-serif;
     font-size: clamp(25px, 3vw, 48px);
 }
-
 .year {
     padding-bottom: 0;
 }
-
 .year-trend {
     border-radius: 3px;
     margin-bottom: 0;
     padding: 26px;
 }
-
 .year-trend h2 {
     text-align: center;
     font-size: 25px;
 }
-
 #year-chart-title {
     font-size: 26px;
 }
-
 .year-trend .figure {
     margin-top: 8px;
 }
-
 .explorer {
     margin-top: 90px;
     padding: 68px 0 78px;
@@ -575,7 +477,6 @@ h1 {
     position: relative;
     isolation: isolate;
 }
-
 .explorer::before {
     content: "";
     position: absolute;
@@ -583,13 +484,11 @@ h1 {
     background: #a7c6db;
     inset: 0 min(-4vw, (1328px - 100vw)/2) 0;
 }
-
 .summary,
 .chart-pane {
     border-radius: 12px;
     padding: 18px 24px;
 }
-
 .summary {
     padding-left: 48px;
     padding-top: 32px;
@@ -598,7 +497,6 @@ h1 {
     justify-content: flex-start;
     font-size: 19px;
 }
-
 .summary h2 {
     font-family: "ProjectSerif", Georgia, serif;
     font-size: 44px;
@@ -609,84 +507,67 @@ h1 {
     margin-bottom: 8px;
     transform: none;
 }
-
 .overview {
     min-height: 310px;
     grid-template-columns: minmax(0, .65fr) minmax(0, 1fr);
     gap: 16px;
     padding: 22px 25px;
 }
-
 .overview > div:first-child {
     display: flex;
     flex-direction: column;
 }
-
 .overview .label {
     margin-top: auto;
 }
-
 .overview h3 {
     text-align: center;
     font-size: 22px;
 }
-
 .overview .figure {
     margin-top: 18px;
 }
-
 .overview h2 {
     font-size: 32px;
     line-height: 1.14;
 }
-
 .country .overview h2 {
     font-size: 47px;
 }
-
 .overview strong {
     font-size: 23px;
     color: #14566a;
 }
-
 .overview .metric {
     font: 700 40px/1.15 Inter, Arial, sans-serif;
     color: #162e3a;
 }
-
 .country .overview .metric {
     color: #14566a;
 }
-
 .journal .ranking {
     background: transparent;
     padding: 0;
 }
-
 .journal .ranking .table-scroll {
     margin-top: 5px;
 }
-
 .journal .ranking table {
     table-layout: fixed;
     min-width: 0;
 }
-
 .journal .ranking th,
 .journal .ranking td {
     width: 25%;
 }
-
 .journal .ranking .rank-cell {
     min-width: 0;
 }
-
 .heatmap-wrap {
     overflow-x: auto;
     margin-top: 14px;
     padding-bottom: 6px;
 }
-
 .heatmap {
     display: grid;
     grid-template-columns: 150px repeat(21, minmax(34px, 1fr));
@@ -694,7 +575,6 @@ h1 {
     min-width: 900px;
     align-items: stretch;
 }
-
 .heatmap .hm-head {
     font-size: 12px;
     font-weight: 700;
@@ -703,7 +583,6 @@ h1 {
     padding: 7px 2px;
     white-space: nowrap;
 }
-
 .heatmap .hm-country {
     display: flex;
     align-items: center;
@@ -715,7 +594,6 @@ h1 {
     border-radius: 6px;
     white-space: nowrap;
 }
-
 .heatmap .hm-cell {
     height: 39px;
     border-radius: 6px;
@@ -725,13 +603,11 @@ h1 {
     font-weight: 700;
     font-variant-numeric: tabular-nums;
 }
-
 .heatmap .hm-cell.missing {
     background: #edf3f6;
     color: #9aabb3;
     font-weight: 500;
 }
-
 .heatmap-legend {
     display: flex;
     align-items: center;
@@ -741,159 +617,131 @@ h1 {
     color: #526875;
     font-size: 13px;
 }
-
 .heatmap-legend .scale {
     display: flex;
     gap: 3px;
 }
-
 .heatmap-legend .scale i {
     display: block;
     width: 25px;
     height: 12px;
     border-radius: 3px;
 }
-
 .heatmap-note {
     font-size: 13px;
     color: #526875;
     margin-top: 10px;
 }
-
 .journal .heatmap-card {
     padding: 22px 24px;
 }
-
 .country .ranking {
     position: relative;
 }
-
 .country .legend {
     position: absolute;
     top: 18px;
     right: 16%;
 }
-
 tbody tr:nth-child(odd) {
     background: white;
 }
-
 tbody tr:nth-child(even) {
     background: #f1f7fa;
 }
-
 .country tbody tr {
     background: white;
 }
-
 @media (max-width: 950px) {
     nav button {
         width: auto;
         min-width: 86px;
         font-size: 16px;
     }
-
     .overview {
         min-height: 0;
     }
-
     .overview .label {
         margin-top: 16px;
     }
-
     .country .legend {
         position: static;
     }
 }
-
 @media (max-width: 750px) {
     .overview,
     .explorer {
         grid-template-columns: minmax(0, 1fr);
     }
-
     .stats {
         grid-template-columns: 1fr;
     }
-
     .stat strong {
         font-size: 26px;
     }
 }
-
 @media (max-width: 750px) {
     .explorer {
         margin-top: 25px;
         padding: 24px 0;
     }
-
     .overview h2,
     .country .overview h2 {
         font-size: 30px;
     }
-
     .year-trend {
         padding: 16px;
     }
-
     .stat {
         min-height: 0;
     }
 }
-
 @media (max-width: 500px) {
     header > div,
     main {
         width: calc(100% - 24px);
     }
-
     header > div {
         align-items: flex-start;
         flex-direction: column;
     }
-
     .card,
     .explorer {
         padding: 12px;
     }
-
     .explorer::before {
         inset-inline: -12px;
     }
 }
 
+/* Year explorer chart: responsive vertical stretching */
+.explorer {
+    align-items: stretch;
+}
 
-/* Tablet landscape: let the Year explorer chart fill the chart pane vertically.
-   The existing <=750px stacked layout and desktop sizing remain unchanged. */
-@media (min-width: 751px) and (max-width: 950px) {
-    .explorer {
-        align-items: stretch;
-    }
+.chart-pane {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+}
 
-    .chart-pane {
-        display: flex;
-        flex-direction: column;
-        min-height: 100%;
-    }
+#year-plot {
+    display: flex;
+    flex: 1 1 auto;
+    min-height: 0;
+}
 
-    #year-plot {
-        display: flex;
-        flex: 1 1 auto;
-        min-height: 0;
-    }
+#year-plot .figure {
+    display: flex;
+    flex: 1 1 auto;
+    height: 100%;
+    min-height: 250px;
+}
 
-    #year-plot .figure {
-        display: flex;
-        flex: 1 1 auto;
-        height: 100%;
-        min-height: 250px;
-    }
-
-    #year-plot svg.year-bars {
-        display: block;
-        width: 100%;
-        height: 100%;
-        min-height: 250px;
-        min-width: 0;
-    }
+#year-plot svg.year-bars {
+    display: block;
+    width: 100%;
+    height: 100%;
+    min-height: 250px;
+    min-width: 0;
 }
