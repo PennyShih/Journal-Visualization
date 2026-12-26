@@ -44,7 +44,7 @@ function yearBars(year){
     const y=12+i*25;
     body+=text(2,y+12,key)+rect(x(0),y,Math.max(0,x(value)-x(0)),13,colors[key])+text(x(value)+7,y+11,value,'start','value');
   });
-  return svg(year+' paper counts by journal',body,565,192,'year-bars');
+  return svg(year+' paper counts by journal', body, 565, 192, 'year-bars');
 }
 function yearPanels(direction=0){
   const year=state.year;
